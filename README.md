@@ -15,6 +15,9 @@ These entries link to independently maintained projects, not vendored copies. In
 | [Matt Pocock Skills](https://github.com/mattpocock/skills) | Software engineering | Requirements, debugging, TDD and review workflows | Claude Code, Codex, Copilot |
 | [Cloudflare Security Audit](https://github.com/cloudflare/security-audit-skill) | Security | Multi-phase security review and verified findings | Skills CLI-compatible agents; check upstream requirements |
 
+| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | Marketing | SEO, copywriting, conversion and analytics | Claude Code, Codex, Cursor, Windsurf |
+| [Humanizer](https://github.com/blader/humanizer) | Writing | Improve natural prose while preserving meaning | Claude Code, Codex, Skills CLI-compatible agents |
+
 ### Installation reference
 
 Run only the command for the package you want. Prefer project scope where supported.
@@ -61,6 +64,50 @@ Claude Code alternative: `claude plugin install mattpocock-skills@claude-plugins
 npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit
 ```
 
+**Marketing Skills**
+```sh
+npx skills add coreyhaines31/marketingskills
+```
+For selective installation: `npx skills add coreyhaines31/marketingskills --skill seo-audit copywriting`.
+
+**Humanizer (Codex, project scope)**
+```sh
+npx skills add blader/humanizer --agent codex
+```
+For Claude Code, select `--agent claude-code` instead. Review edits for factual accuracy; this is not an AI-detector bypass tool.
+
+## Individual skill index
+
+These are capabilities within the packages above, not additional packages to install twice. Invocation syntax varies by agent.
+
+| Skill | Upstream source | Purpose |
+| --- | --- | --- |
+| grill-me | [Matt Pocock](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md) | Challenge assumptions and resolve design decisions |
+| tdd | [Matt Pocock](https://github.com/mattpocock/skills/blob/main/skills/engineering/tdd/SKILL.md) | Red-green-refactor development |
+| code-review | [Matt Pocock](https://github.com/mattpocock/skills/blob/main/skills/engineering/code-review/SKILL.md) | Review implementation against standards and specification |
+| seo-audit | [Marketing Skills](https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit) | Diagnose SEO problems |
+| copywriting | [Marketing Skills](https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting) | Improve website and landing-page copy |
+| humanizer | [Humanizer](https://github.com/blader/humanizer) | Edit unnatural prose for human readers |
+
+ECC also offers overlapping engineering capabilities. Choose one workflow where possible.
+
+## AI SDLC lifecycle map
+
+| Stage | Suggested packages or skills |
+| --- | --- |
+| Discovery and requirements | grill-me, Matt Pocock Skills |
+| Architecture and design | Hallmark, Anatomy, Impeccable |
+| Implementation | Ponytail, ECC |
+| Testing | tdd, ECC |
+| Review and governance | code-review, Cloudflare Security Audit |
+| Content and launch | copywriting, humanizer, seo-audit |
+| Growth and optimization | Marketing Skills (analytics, conversion, AI SEO) |
+
+## Deferred candidates
+
+- apple-design: exact upstream identity not verified; overlaps existing design packages.
+- lemo-opuscar: name and upstream identity unclear; do not install until verified.
+
 ## Suggested adoption order
 
 1. Hallmark or Impeccable for website design (start with one).
@@ -69,6 +116,8 @@ npx skills add https://github.com/cloudflare/security-audit-skill --skill securi
 4. Ponytail for code simplicity.
 5. Cloudflare Security Audit for authorized security reviews.
 6. ECC for broader agent configuration after evaluating overlap with the other packages.
+7. Marketing Skills for SEO and launch readiness.
+8. Humanizer for editorial review.
 
 ## Safety and maintenance
 
