@@ -167,3 +167,7 @@ Humanizer, Matt Pocock Skills, Ponytail and Marketing Skills are already listed 
 ### Evaluation priorities
 
 Start with SkillSpector before adopting third-party skills, then Playwright, Context7 and Chrome DevTools for browser testing and documentation. Evaluate Superpowers, gstack and Elephant-Goldfish separately to avoid overlapping orchestration. Review network access, credentials, browser profiles, hooks and data retention before enabling integrations. Never route confidential or employer data through unapproved services.
+
+## Data Acquisition Agent Toolkit
+
+[12 original agent skills](skills/data-acquisition/README.md) covering compliant discovery, APIs, bulk downloads, browser scraping, repository harvesting, PDF/OCR extraction, incremental crawling, deduplication, validation and Markdown conversion. These are procedural skills, not installed or tested executables.
